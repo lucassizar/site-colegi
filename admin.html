@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administração de Notícias</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Painel de Administração</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="noticias.html">Portal de Notícias</a></li>
+            <li><a href="historia.html">História</a></li>
+            <li><a href="admin.html">Admin</a></li>
+            <li><a href="referencias.html">Referências</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="conteudo">
+    <h2>Publicar nova notícia</h2>
+
+    <form id="formNoticia">
+        <label>Título:</label>
+        <input type="text" id="titulo" required>
+
+        <label>Conteúdo:</label>
+        <textarea id="conteudo" required></textarea>
+
+        <label>Tema:</label>
+        <select id="tema">
+            <option value="esportes">Esportes</option>
+            <option value="enem">ENEM</option>
+        </select>
+
+        <button type="submit">Publicar</button>
+    </form>
+
+    <p id="mensagem"></p>
+</section>
+
+<script src="script.js"></script>
+
+<footer>
+    <p>&copy; 2025 Colégio Ângelo Gusso</p>
+</footer>
+
+</body>
+</html>
